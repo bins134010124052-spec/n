@@ -1,0 +1,22 @@
+{
+  "name": "assignment-shop",
+  "version": "1.0.0",
+  "description": "CLI and HTTP Server for e-commerce store",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "seed": "node seed.js"
+  },
+  "keywords": ["cli", "http-server", "ecommerce"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {
+    "nodemon": "^3.0.0",
+    "chalk": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
